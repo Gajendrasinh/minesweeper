@@ -1,0 +1,10 @@
+org\gic\domain\Board$CellConsumer.class
+org\gic\domain\Position.class
+org\gic\io\BoardRenderer.class
+org\gic\Game$Status.class
+org\gic\domain\Cell.class
+org\gic\domain\Board.class
+org\gic\App.class
+org\gic\Game.class
+org\gic\io\CoordinateParser.class
+org\gic\io\Cli.class
